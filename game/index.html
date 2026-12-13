@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lanterndeep — a maze game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="play-area">
+    <canvas id="game-canvas" width="920" height="640"></canvas>
+    <div id="overlay">
+      <div id="overlay-box">
+        <h1 id="overlay-title">🏮 Lanterndeep</h1>
+        <p id="overlay-text">Three flooded mazes guard the old lighthouse heart.
+        Carry your lantern through: find the brass key, gather the drowned gems,
+        mind the shades, and reach the glowing exit before your light runs thin.</p>
+        <div id="overlay-stats"></div>
+        <button id="overlay-btn">Enter the maze</button>
+        <p class="controls">Move: WASD / arrow keys · Sprint: Shift · Pause: P · Sound: M</p>
+      </div>
+    </div>
+  </div>
+  <aside id="side-panel">
+    <h2>🏮 Lanterndeep</h2>
+    <div class="stat"><span>Level</span><b id="hud-level">1 / 3</b></div>
+    <div class="stat"><span>⏱️ Time</span><b id="hud-time">0:00.0</b></div>
+    <div class="stat"><span>👣 Steps</span><b id="hud-steps">0</b></div>
+    <div class="stat"><span>💎 Gems</span><b id="hud-gems">0 / 5</b></div>
+    <div class="stat"><span>❤️ Hearts</span><b id="hud-hearts">❤️❤️❤️</b></div>
+    <div class="stat"><span>🗝️ Key</span><b id="hud-key">—</b></div>
+    <h3>Map — fills as you explore</h3>
+    <canvas id="minimap" width="240" height="180"></canvas>
+    <div id="legend">
+      <div><i class="dot player"></i> you</div>
+      <div><i class="dot exit"></i> exit (once seen)</div>
+      <div><i class="dot key"></i> brass key</div>
+      <div><i class="dot gem"></i> gem</div>
+      <div><i class="dot shade"></i> shade</div>
+    </div>
+    <p id="objective">Find the glowing exit.</p>
+    <div class="panel-btns">
+      <button id="btn-pause">Pause</button>
+      <button id="btn-restart">Restart level</button>
+      <button id="btn-sound">Sound: on</button>
+    </div>
+  </aside>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
