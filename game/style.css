@@ -1,0 +1,48 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Georgia, 'Times New Roman', serif; color: #f2e7d3;
+  background: radial-gradient(1100px 700px at 40% -10%, #24344a 0%, #101826 55%, #070b12 100%);
+  min-height: 100vh;
+}
+#app { display: flex; gap: 16px; max-width: 1260px; margin: 0 auto; padding: 14px; }
+#play-area { position: relative; flex: none; }
+#game-canvas {
+  display: block; border: 2px solid #4a5a6a; border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.55); background: #0a0f16;
+}
+#overlay {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: rgba(5, 9, 15, .72); border-radius: 12px;
+}
+#overlay.hidden { display: none; }
+#overlay-box { text-align: center; max-width: 620px; padding: 26px 30px; }
+#overlay-box h1 { font-size: 46px; color: #ffb454; text-shadow: 0 2px 18px rgba(255,150,40,.35); margin-bottom: 12px; }
+#overlay-text { font-size: 17px; line-height: 1.55; color: #e6dbc4; margin-bottom: 16px; }
+#overlay-stats { font-size: 18px; line-height: 1.7; color: #ffd9a0; margin-bottom: 16px; }
+#overlay-btn {
+  background: linear-gradient(#e08a2e, #b95f14); color: #fff8ec; border: 1px solid #ffb454;
+  border-radius: 10px; padding: 13px 30px; cursor: pointer; font-family: inherit;
+  font-size: 19px; font-weight: bold; box-shadow: 0 3px 12px rgba(0,0,0,.5);
+}
+#overlay-btn:hover { filter: brightness(1.12); }
+.controls { color: #9db2c4; margin-top: 14px; font-size: 14px; }
+#side-panel {
+  flex: 1; min-width: 264px; background: rgba(16, 24, 36, .88); border: 1px solid #4a5a6a;
+  border-radius: 12px; padding: 16px;
+}
+#side-panel h2 { color: #ffb454; font-size: 24px; margin-bottom: 12px; }
+#side-panel h3 { color: #ffd9a0; font-size: 15px; margin: 14px 0 8px; }
+.stat { display: flex; justify-content: space-between; padding: 5px 2px; border-bottom: 1px dashed #33465c; font-size: 16px; }
+.stat b { color: #ffe9c4; }
+#minimap { display: block; margin: 0 auto; border: 1px solid #4a5a6a; border-radius: 8px; background: #0a1018; }
+#legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font-size: 13px; color: #cfe0ee; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
+.dot.player { background: #ffd9a0; } .dot.exit { background: #5ac97a; }
+.dot.key { background: #ffb454; } .dot.gem { background: #5ac9e8; } .dot.shade { background: #b06ac9; }
+#objective { margin-top: 12px; color: #ffe9c4; font-size: 15px; line-height: 1.45; min-height: 44px; }
+.panel-btns { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.panel-btns button {
+  background: #22303f; color: #f2e7d3; border: 1px solid #5a6d80; border-radius: 8px;
+  padding: 7px 12px; cursor: pointer; font-family: inherit; font-size: 14px;
+}
+.panel-btns button:hover { background: #2e4154; }
